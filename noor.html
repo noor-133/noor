@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Mahmoud – Cyber Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;500;600&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Matrix-like background effect -->
+  <div class="matrix-bg"></div>
+  
+  <!-- Terminal-like top bar -->
+  <div class="terminal-bar">
+    <div class="terminal-controls">
+      <span class="terminal-btn close"></span>
+      <span class="terminal-btn minimize"></span>
+      <span class="terminal-btn expand"></span>
+    </div>
+    <div class="terminal-title">noor@cyber-portfolio:~</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-container">
+      <h1 class="glitch" data-text="Noor Mahmoud">Noor Mahmoud</h1>
+      <div class="hamburger" id="hamburger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#introduction"><span class="nav-icon">></span> About Me</a></li>
+        <li><a href="#skills"><span class="nav-icon">></span> Skills</a></li>
+        <li><a href="#certifications"><span class="nav-icon">></span> Certifications</a></li>
+        <li><a href="#work-experience"><span class="nav-icon">></span> Experience</a></li>
+        <li><a href="#projects"><span class="nav-icon">></span> Projects</a></li>
+        <li><a href="#achievements"><span class="nav-icon">></span> Achievements</a></li>
+        <li><a href="#traits"><span class="nav-icon">></span> Personal Traits</a></li>
+        <li><a href="#contact"><span class="nav-icon">></span> Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header / Introduction -->
+  <header>
+    <div class="typewriter">
+      <h1 class="terminal-text">Welcome to my cyber portfolio! <span class="blink">_</span></h1>
+    </div>
+    <div class="command-line">
+      <span class="prompt">user@visitor:~$</span>
+      <span class="command">cat intro.txt</span>
+    </div>
+    <p class="terminal-output">I'll be introducing myself in a more casual way here, but if you prefer a formal overview, feel free to <a href="#" class="neon-link">access my CV</a>.</p>
+    <div class="hacker-tag">
+      <span class="tag-label">STATUS:</span>
+      <span class="tag-value active">ACTIVE</span>
+    </div>
+  </header>
+
+  <!-- Introduction Section -->
+  <section id="introduction">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> About Me</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="console-box">
+      <div class="console-header">
+        <span>user_profile.exe</span>
+        <div class="console-controls">
+          <i class="fas fa-minus"></i>
+          <i class="fas fa-square"></i>
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+      <div class="console-body">
+        <p class="console-line"><span class="console-prompt">>></span> I work in cybersecurity... and yes, I enjoy chasing problems just to fix them <span class="console-emote">:)</span></p>
+        <p class="console-line"><span class="console-prompt">>></span> I've worked on cloud security, threat monitoring, and compliance, and I love bringing AI into everything I do — not just using it, but actually <strong class="highlight">learning how to build AI models from scratch</strong> and make them work for me.</p>
+        <p class="console-line"><span class="console-prompt">>></span> I enjoy leading teams when needed, solving problems before they grow, and always learning. And as for CTFs... yeah, you'll always find me there <span class="console-emote">:)</span>. I've done attacks, reverse engineering, forensics — and these challenges make me confident facing real-world threats.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Skills & My Cyber Adventure</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="cards-container">
+      <div class="card hack-card">
+        <div class="card-header">
+          <h3><i class="fas fa-code"></i> Programming Languages</h3>
+          <span class="card-label">TOOLS</span>
+        </div>
+        <div class="card-body">
+          <p>My adventure starts with code. I speak Python, JavaScript, Java, C++, HTML, and CSS — my magic tools to build, hack, and explore digital worlds. Every line I write is a step closer to solving a mystery or automating a problem.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag">python</span>
+          <span class="tag">javascript</span>
+          <span class="tag">java</span>
+          <span class="tag">c++</span>
+        </div>
+      </div>
+
+      <div class="card hack-card">
+        <div class="card-header">
+          <h3><i class="fas fa-robot"></i> AI & Data Tools</h3>
+          <span class="card-label">INTELLIGENCE</span>
+        </div>
+        <div class="card-body">
+          <p>AI is my trusty companion. From Scikit-learn, TensorFlow, Keras, Pandas, NumPy, to OpenAI API and ChatGPT for Security Automation — I craft smart models, uncover hidden patterns, and predict anomalies before they even happen.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag">tensorflow</span>
+          <span class="tag">keras</span>
+          <span class="tag">pandas</span>
+          <span class="tag">openai</span>
+        </div>
+      </div>
+
+      <div class="card hack-card">
+        <div class="card-header">
+          <h3><i class="fas fa-shield-alt"></i> Security Tools & Frameworks</h3>
+          <span class="card-label">OFFENSIVE</span>
+        </div>
+        <div class="card-body">
+          <p>Here comes the offensive side of my journey. With Metasploit, Burp Suite, Nmap, Nikto, Autopsy, Volatility, The Sleuth Kit, Ghidra, SQLMap, MITRE ATT&CK, and Wireshark.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag">metasploit</span>
+          <span class="tag">nmap</span>
+          <span class="tag">burp suite</span>
+          <span class="tag">wireshark</span>
+        </div>
+      </div>
+
+      <div class="card hack-card">
+        <div class="card-header">
+          <h3><i class="fas fa-globe"></i> Web & Development Tools</h3>
+          <span class="card-label">DEVELOPMENT</span>
+        </div>
+        <div class="card-body">
+          <p>Firebase, Django, Postman — these are my bridges to the web world. I build secure platforms, connect users, and make data flow seamlessly, combining development skills with cybersecurity insight.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag">django</span>
+          <span class="tag">firebase</span>
+          <span class="tag">postman</span>
+          <span class="tag">api</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Certifications</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="cards-container">
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-user-secret"></i> CEH - Certified Ethical Hacker</h3>
+          <span class="card-label">EC-COUNCIL</span>
+        </div>
+        <div class="card-body">
+          <p>This certification was a real turning point for me. It pulled me deep into the offensive side of cybersecurity — vulnerability discovery, network probing, and thinking exactly like an attacker before they strike.</p>
+          <p class="quote">"They started calling me 'Doctor' even though we were the same age"</p>
+        </div>
+      </div>
+
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-lock"></i> CompTIA Security+</h3>
+          <span class="card-label">COMPTIA</span>
+        </div>
+        <div class="card-body">
+          <p>This certification gave me the core fundamentals of cybersecurity — from risk management to incident response and securing networks and systems. It helped me understand how to protect real environments.</p>
+        </div>
+      </div>
+
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-brain"></i> IBM Generative AI for Cybersecurity</h3>
+          <span class="card-label">IBM</span>
+        </div>
+        <div class="card-body">
+          <p>This certification gave me a clear understanding of how AI fits into cybersecurity and how it can improve analysis and automation. Learned the basics of using AI for threat detection and data analysis.</p>
+        </div>
+      </div>
+
+
+      <!-- HCIA-Cloud -->
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-cloud"></i> HCIA-Cloud Computing v5</h3>
+          <span class="card-label">HUAWEI</span>
+        </div>
+        <div class="card-body">
+          <p>This certification provided me with a solid understanding of cloud infrastructures, including service models such as IaaS, PaaS, and SaaS, as well as the fundamentals of managing virtualized data centers.</p>
+        </div>
+      </div>
+
+      <!-- Cyber Warriors -->
+      <div class="card hack-card">
+        <div class="cert-badge">TRAINING</div>
+        <div class="card-header">
+          <h3><i class="fas fa-shield-halved"></i> Cyber Warriors Training</h3>
+          <span class="card-label">NATIONAL</span>
+        </div>
+        <div class="card-body">
+          <p>This intensive training program was one of the most impactful experiences in my cybersecurity journey. Through it, I gained hands-on skills in threat analysis, digital forensics, network defense, and real-world attack simulations.</p>
+        </div>
+      </div>
+
+      <!-- Immersive Labs -->
+      <div class="card hack-card">
+        <div class="cert-badge">PLATFORM</div>
+        <div class="card-header">
+          <h3><i class="fas fa-vial"></i> Immersive Labs</h3>
+          <span class="card-label">HANDS-ON</span>
+        </div>
+        <div class="card-body">
+          <p>This program kept my skills always up to date. I worked on real-world challenges, learned to use new tools and techniques, and improved my ability to handle various cybersecurity scenarios.</p>
+        </div>
+      </div>
+
+      <!-- NDG Linux -->
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fab fa-linux"></i> NDG Linux Essentials</h3>
+          <span class="card-label">CISCO</span>
+        </div>
+        <div class="card-body">
+          <p>I took this certification by accident 😅… and what a great accident! It gave me a solid foundation in Linux, from handling files and users to managing permissions and running basic commands.</p>
+          <p class="quote">"Honestly, it helped me understand the most widely used operating environment in cybersecurity"</p>
+        </div>
+      </div>
+
+      <!-- CCNA Series -->
+      <div class="card hack-card">
+        <div class="cert-badge">STUDIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-network-wired"></i> CCNA Series</h3>
+          <span class="card-label">CISCO</span>
+        </div>
+        <div class="card-body">
+          <p>I completed the entire CCNA series and studied it for 160 hours 😅… but guess what? I didn't take the exam! Even so, the journey was amazing. I learned all the networking basics.</p>
+          <p class="quote">"The course gave me a lot of confidence in handling and solving network issues"</p>
+        </div>
+      </div>
+
+      <!-- Cybersecurity Essentials -->
+      <div class="card hack-card">
+        <div class="cert-badge">CERTIFIED</div>
+        <div class="card-header">
+          <h3><i class="fas fa-key"></i> Cybersecurity Essentials</h3>
+          <span class="card-label">CISCO</span>
+        </div>
+        <div class="card-body">
+          <p>I found this certification for free 😅, and I took it without hesitation… and honestly, I loved it! It was amazing for reviewing the fundamentals of cybersecurity.</p>
+          <p class="quote">"It helped me refresh and strengthen my core knowledge in a fun and easygoing way"</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="cert-stats">
+      <div class="stat-box">
+        <div class="stat-number">9</div>
+        <div class="stat-label">Total Certifications</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Industry Recognized</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">160+</div>
+        <div class="stat-label">Study Hours (CCNA)</div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Work Experience -->
+  <section id="work-experience">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Work Experience</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2025</div>
+        <div class="timeline-content hack-card">
+          <div class="card-header">
+            <h3><i class="fas fa-chalkboard-teacher"></i> Ethical Hacking & CTF Instructor</h3>
+            <span class="card-label">AL-LAITH ACADEMY</span>
+          </div>
+          <div class="card-body">
+            <p>Taught students how to think like hackers — not to cause trouble, but to understand how attacks happen so they can defend against them. Delivered hands-on CTF training covering web security, reverse engineering, cryptography, and forensics.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-date">2024</div>
+        <div class="timeline-content hack-card">
+          <div class="card-header">
+            <h3><i class="fas fa-university"></i> Cybersecurity Intern</h3>
+            <span class="card-label">JORDAN ISLAMIC BANK</span>
+          </div>
+          <div class="card-body">
+            <p>Monitored and analyzed real-time security events using SIEM tools. Performed vulnerability assessments using Nessus. This is where my interest in fraud really started - seeing how financial systems get attacked made me dive deeper into fraud detection.</p>
+          </div>
+        </div>
+      </div>
+            <div class="timeline-item">
+        <div class="timeline-date">2025</div>
+        <div class="timeline-content hack-card">
+          <div class="card-header">
+            <h3><i class="fas fa-university"></i> Data Analysis & Artificial Intelligence Training </h3>
+            <span class="card-label">Ministry of Youth</span>
+          </div>
+          <div class="card-body">
+            <p>This was a real turning point in my journey! 😎 For the first time, I combined cybersecurity with artificial intelligence in a practical way.Out of 1,400 applicants, 200 were shortlisted for interviews, and only 24 were accepted into the program. The training was extremely intensive — I completed 120 hours of AI and 30 hours of business management to understand how projects are run.The 4-month program felt like 4 years of university in one go 💪.I worked on real-world predictive analysis projects, designed interactive Power BI dashboards, and strengthened my problem-solving and analytical skills from end to end.The training was off-site, almost like a hands-on bootcamp, and it was an amazing opportunity to build professional connections — I even met the minister!In short, it changed the way I think and work, combining AI and cybersecurity in an unforgettable way.</p>
+          </div>
+        </div>
+              <div class="timeline-item">
+        <div class="timeline-date">2025</div>
+        <div class="timeline-content hack-card">
+          <div class="card-header">
+            <h3><i class="fas fa-university"></i> Penetration Tester Intern – Classera </h3>
+            <span class="card-label">Classera</span>
+          </div>
+          <div class="card-body">
+            <p>I dove into the world of the web with excitement 😎, working to enhance Classera’s web application security by identifying vulnerabilities like XSS, SQL Injection, and authentication flaws.The experience taught me how to think like a hacker—but ethically—and how to assess and protect web applications before anyone else finds the weaknesses.Honestly, it made me truly appreciate the importance of practical security in the real-world web environment.
+</p>
+          </div>
+        </div>
+              <div class="timeline-item">
+        <div class="timeline-date">2025</div>
+        <div class="timeline-content hack-card">
+          <div class="card-header">
+            <h3><i class="fas fa-university"></i> Cybersecurity Trainee – Cyber Advance for Women in MENA</h3>
+            <span class="card-label">Correlation One</span>
+          </div>
+          <div class="card-body">
+            <p>I completed a 22-week competitive training program, covering IT fundamentals, operating systems, networking, security controls, threat analysis, incident response, and risk management.The program was super hands-on, full of labs, and my instructor had over 10 years of experience in the field — honestly, I attended every session just because it was so much fun 😄.I applied my knowledge to 17 real-world case studies, focusing on security architecture, enterprise threat mitigation, and regulatory compliance.Graduated with honors 🎓, showing off my technical skills and cybersecurity problem-solving.</p>
+          </div>
+        </div>
+
+      </div>
+      
+      <!-- Additional timeline items would follow same pattern -->
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Projects</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="cards-container">
+      <div class="card hack-card project-highlight">
+        <div class="project-status">
+          <span class="status-indicator active"></span>
+          ACTIVE PROJECT
+        </div>
+        <div class="card-header">
+          <h3><i class="fas fa-project-diagram"></i> Fraud Detection System</h3>
+          <span class="card-label">AI & CYBERSECURITY</span>
+        </div>
+        <div class="card-body">
+          <p>AI-powered system detecting suspicious financial transactions in real time. Developed using machine learning algorithms with Scikit-learn, OpenAI API, Neural Networks, and Keras. Built the web platform using Django and Firebase.</p>
+          <div class="tech-stack">
+            <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="tech-tag"><i class="fas fa-brain"></i> TensorFlow</span>
+            <span class="tech-tag"><i class="fas fa-database"></i> Django</span>
+            <span class="tech-tag"><i class="fas fa-fire"></i> Firebase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Achievements</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="console-box">
+      <div class="console-header">
+        <span>achievements.log</span>
+        <div class="console-controls">
+          <i class="fas fa-minus"></i>
+          <i class="fas fa-square"></i>
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+      <div class="console-body">
+        <p class="console-line"><span class="console-prompt success">[+]</span> ICE at ASU – Finalist</p>
+        <p class="console-line"><span class="console-prompt success">[+]</span> National Technology Festival – Finalist</p>
+        <p class="console-line"><span class="console-prompt success">[+]</span> CTF Competitions – Ethical hacking, forensics, crypto, reverse engineering. Won Game Hacking Village at BSides Amman</p>
+        <p class="console-line"><span class="console-prompt success">[+]</span> Programming Contest – Winner</p>
+        <p class="console-line"><span class="console-prompt success">[+]</span> SheHacks Cybersecurity Competition – Winner</p>
+        <p class="console-line"><span class="console-prompt">>></span> <strong>Curious about my achievements?</strong> <a href="#contact" class="neon-link">Contact me for details!</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Traits -->
+  <section id="traits">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Personal Traits</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="cards-container">
+      <div class="trait-card">
+        <div class="trait-icon">
+          <i class="fas fa-passport"></i>
+        </div>
+        <h3>Valid Residency</h3>
+        <p>I hold a valid residency permit.</p>
+      </div>
+      <div class="trait-card">
+        <div class="trait-icon">
+          <i class="fas fa-plane"></i>
+        </div>
+        <h3>Ability to Travel</h3>
+        <p>I am able to travel freely when needed.</p>
+      </div>
+      <div class="trait-card">
+        <div class="trait-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Fast Learner</h3>
+        <p>Quick to learn and adapt to new environments.</p>
+      </div>
+      <div class="trait-card">
+        <div class="trait-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Responsible</h3>
+        <p>Highly responsible and committed to tasks.</p>
+      </div>
+      <div class="trait-card">
+        <div class="trait-icon">
+          <i class="fas fa-language"></i>
+        </div>
+        <h3>English Speaker</h3>
+        <p>Fluent in English for professional communication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-header">
+      <h2><span class="section-icon">[root@noor]</span> Contact</h2>
+      <div class="terminal-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div class="contact-info">
+          <h3>Email</h3>
+          <a href="mailto:noormahmoudaboshab@gmail.com" class="neon-link">noormahmoudaboshab@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fab fa-linkedin"></i>
+        </div>
+        <div class="contact-info">
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/noor-abo-shab-0936a0231/" class="neon-link">linkedin.com/in/noor-abo-shab</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fas fa-phone"></i>
+        </div>
+        <div class="contact-info">
+          <h3>Phone</h3>
+          <a href="tel:+966563979560" class="neon-link">+966 563979560</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fas fa-file-alt"></i>
+        </div>
+        <div class="contact-info">
+          <h3>CV</h3>
+          <a href="https://drive.google.com/file/d/1g50vtiHFaPua2p-mj-iUZ7ku4nmfuqNf/view?usp=sharing" class="neon-link">View/Download CV</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="hacker-command">
+      <p><span class="prompt">noor@portfolio:~$</span> <span class="typed-command">connect --with noor</span></p>
+      <p class="output-line">Establishing secure connection...</p>
+      <p class="output-line success">Connection established! Ready to collaborate.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-text">© 2025 Noor Mahmoud – Cyber Portfolio</p>
+      <div class="footer-links">
+        <span class="connection-status">
+          <span class="status-indicator active"></span>
+          CONNECTED
+        </span>
+        <span class="visitor-count">
+          <i class="fas fa-eye"></i>
+          <span id="visitor-counter">0001</span> visitors
+        </span>
+      </div>
+    </div>
+    <div class="scan-line"></div>
+  </footer>
+
+  <script>
+    // Simple visitor counter
+    document.addEventListener('DOMContentLoaded', function() {
+      // Visitor counter animation
+      let counter = document.getElementById('visitor-counter');
+      let count = 1;
+      let target = Math.floor(Math.random() * 100) + 50;
+      
+      let interval = setInterval(() => {
+        if (count < target) {
+          count++;
+          counter.textContent = count.toString().padStart(4, '0');
+        } else {
+          clearInterval(interval);
+        }
+      }, 100);
+      
+      // Mobile menu toggle
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('nav-menu');
+      
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+      });
+      
+      // Matrix-like background effect
+      const matrixBg = document.querySelector('.matrix-bg');
+      for (let i = 0; i < 50; i++) {
+        let char = document.createElement('div');
+        char.className = 'matrix-char';
+        char.textContent = Math.random() > 0.5 ? '1' : '0';
+        char.style.left = `${Math.random() * 100}%`;
+        char.style.animationDelay = `${Math.random() * 5}s`;
+        char.style.animationDuration = `${3 + Math.random() * 7}s`;
+        matrixBg.appendChild(char);
+      }
+      
+      // Glitch effect on header
+      const glitch = document.querySelector('.glitch');
+      setInterval(() => {
+        if (Math.random() > 0.7) {
+          glitch.classList.add('glitch-active');
+          setTimeout(() => {
+            glitch.classList.remove('glitch-active');
+          }, 200);
+        }
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
